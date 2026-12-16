@@ -1,0 +1,10 @@
+{
+  "host": "127.0.0.1",
+  "results": [
+    {
+      "port": 8000,
+      "state": "open",
+      "banner": "HTTP/1.0 200 OK"
+    }
+  ]
+}
