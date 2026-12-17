@@ -9,7 +9,7 @@ Scanner de ports TCP multithread en Python, avec détection d'état
 - Banner grabbing (identification du service)
 - Export des résultats en JSON
 
-## Utilisation
+
 ## Utilisation
 ```bash
 python3 scanner.py <cible> [-p <début-fin>] [-o <fichier.json>]
